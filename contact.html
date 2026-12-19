@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Agril Sutama Ardhana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Hubungi Saya</h1>
+        <p>Kirim pesan melalui formulir atau tautan media sosial di bawah ini</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Form Kontak</h2>
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap</label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telepon">Nomor Telepon / WhatsApp</label>
+                    <input type="tel" id="telepon" name="telepon" placeholder="08xxxxxxxxxx">
+                </div>
+
+                <div class="form-group">
+                    <label for="tanggal">Tanggal Menghubungi</label>
+                    <input type="date" id="tanggal" name="tanggal">
+                </div>
+
+                <div class="form-group">
+                    <label for="subjek">Subjek</label>
+                    <select id="subjek" name="subjek" required>
+                        <option value="">-- Pilih Subjek --</option>
+                        <option value="kuliah">Diskusi Kuliah</option>
+                        <option value="proyek">Kolaborasi Proyek</option>
+                        <option value="lainnya">Lainnya</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Balas Melalui</label>
+                    <div class="opsi-inline">
+                        <span>
+                            <input type="radio" id="balas-email" name="balas" value="email" checked>
+                            <label for="balas-email">Email</label>
+                        </span>
+                        <span>
+                            <input type="radio" id="balas-wa" name="balas" value="whatsapp">
+                            <label for="balas-wa">WhatsApp</label>
+                        </span>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input type="checkbox" id="konfirmasi" name="konfirmasi" required>
+                    <label for="konfirmasi">Saya memastikan data yang diisi sudah benar</label>
+                </div>
+
+                <div class="tombol-grup">
+                    <button type="submit">Kirim Pesan</button>
+                    <button type="reset">Reset</button>
+                </div>
+            </form>
+        </section>
+
+        <section>
+            <h2>Media Sosial &amp; Tautan</h2>
+            <ul class="sosmed-list">
+                <li>
+                    <span>Instagram</span>
+                    <a href="https://instagram.com/diplodescendantt/" target="_blank">@diplodescendantt</a>
+                </li>
+                <li>
+                    <span>GitHub</span>
+                    <a href="https://github.com/AgrilSutamaArdhana" target="_blank">github.com/AgrilSutamaArdhana</a>
+                </li>
+                <li>
+                    <span>Website Kampus</span>
+                    <a href="https://uad.ac.id" target="_blank">Universitas Ahmad Dahlan</a>
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Lokasi Kampus</h2>
+            <div class="embed-box">
+                <iframe
+                    title="Lokasi Kampus 4 Universitas Ahmad Dahlan"
+                src="https://maps.google.com/maps?q=Universitas+Ahmad+Dahlan+Kampus+4+Yogyakarta&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                width="600"
+                height="400"
+                style="border:0;"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Agril Sutama Ardhana — 2500016034</p>
+    </footer>
+</body>
+</html>
